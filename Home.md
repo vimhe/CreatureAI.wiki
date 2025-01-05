@@ -3,7 +3,7 @@ Welcome to the CreatureAI wiki!
 # How to  run example project .
 
 1. Buy plugins " Creature AI (StateTree)", and download it  
-Place the plugin (CreatureAI) in the project pulgins directory
+Place the plugin (CreatureAI) in the project pulgins directory (You can create a new project or place it in your project)
 
 2. Open example map, and run
 
